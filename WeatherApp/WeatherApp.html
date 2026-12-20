@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body data-theme="default">
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <main class="app">
+      <h1 class="title">Sky<span>Cast</span></h1>
+
+      <div class="controls">
+        <label for="city-select">City</label>
+        <select name="cities" id="city-select">
+          <option value=""></option>
+          <option value="new york">New York</option>
+          <option value="los angeles">Los Angeles</option>
+          <option value="chicago">Chicago</option>
+          <option value="paris">Paris</option>
+          <option value="tokyo">Tokyo</option>
+          <option value="london">London</option>
+        </select>
+        <button type="button" id="get-weather-btn">Get Weather</button>
+      </div>
+
+      <section id="weather-display" class="card">
+        <h2 id="location"></h2>
+        <img id="weather-icon" alt="weather icon" />
+        <p id="weather-main"></p>
+
+        <div class="temp-row">
+          <span id="main-temperature" class="big"></span>
+        </div>
+
+        <div class="stats">
+          <p>Feels like <span id="feels-like"></span></p>
+          <p>Humidity <span id="humidity"></span></p>
+          <p>Wind <span id="wind"></span></p>
+          <p>Wind gust <span id="wind-gust"></span></p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
